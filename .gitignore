@@ -1,0 +1,9 @@
+nexilabel.db
+nexilabel.db-*
+*.backup*.html
+patch.js
+patch-map-batch.js
+client-sync.js
+node_modules/
+.DS_Store
+Thumbs.db
